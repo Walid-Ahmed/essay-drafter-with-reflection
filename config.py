@@ -1,5 +1,11 @@
+# Configuration file for the Essay Drafter with Reflection project
+# This file contains the topic, model settings, and prompts used in the essay generation process
+
+# The topic for the essay
 topic = "Artificial Intelligence in Education"
 
+# Prompt for generating the initial draft essay
+# This instructs the AI to write a complete, structured essay on the given topic
 prompt_drafter = """
 You are an expert academic writer.
 
@@ -22,7 +28,8 @@ Requirements:
 Generate the complete essay now.
 """
 
-
+# Prompt for reflecting on the draft essay
+# This asks the AI to critically evaluate the draft and provide constructive feedback
 reflection_prompt = """
 You are an expert writing reviewer and editor.
 
@@ -79,7 +86,8 @@ Score: X/10
 Brief justification.
 """
 
-
+# Prompt for revising the essay based on the reflection feedback
+# This instructs the AI to address all critiques and produce an improved version
 revision_prompt = """
 You are an expert academic writer and editor.
 
@@ -117,4 +125,6 @@ Before writing the revised essay, internally map each major feedback point to a 
 
 Return only the final revised essay.
 """
-model="gpt-4o-mini"
+
+# The AI model to use for generating responses
+model = "gpt-4o-mini"

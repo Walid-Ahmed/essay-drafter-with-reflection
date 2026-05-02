@@ -1,6 +1,11 @@
 
+# Utility file for essay drafting prompts
+# This file contains alternative or additional prompt configurations
+
+# The topic for the essay
 topic = "Artificial Intelligence in Education"
 
+# Prompt for generating the initial draft essay using f-string formatting
 prompt_drafter = f"""
 You are an expert academic writer.
 
